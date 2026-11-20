@@ -145,6 +145,19 @@ export default function SubjectPage({ params }: { params: { subjectId: string } 
  <span className="flex items-center gap-1 text-[13px] font-bold text-brand-600 shrink-0">Open <Icon name="arrowUpRight" size={15} /></span>
  </Link>
  )}
+ {sub.id === "english" && (
+ <Link
+ href="/important-questions/english-sample-paper"
+ className="mt-4 flex items-center justify-between gap-4 bg-white border border-slate-200 rounded-2xl p-5 hover:shadow-lift hover:-translate-y-0.5 transition"
+ >
+ <div>
+ <p className="font-mono text-[11px] font-semibold uppercase tracking-[.14em] text-ink-mute">Official CBSE 184 · printable</p>
+ <h2 className="font-bold text-[17px] mt-1">English Sample Paper 2025-26</h2>
+ <p className="text-[13px] text-ink-soft mt-1">The official sample paper, printable with one click, plus Advanced Print for double-sided printing. Solutions on a separate view-only page.</p>
+ </div>
+ <span className="flex items-center gap-1 text-[13px] font-bold text-brand-600 shrink-0">Open <Icon name="arrowUpRight" size={15} /></span>
+ </Link>
+ )}
  {sub.id === "sst" && (
  <Link
  href="/important-questions/sst"

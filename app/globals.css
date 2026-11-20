@@ -66,6 +66,20 @@ body { @apply bg-gbg text-ink font-sans antialiased; text-rendering: optimizeLeg
   .card-g, .slide-stage { box-shadow: none; break-inside: avoid; }
 }
 
+/* ---------- solutions pages: view-only, never printable ---------- */
+@media print {
+  body.no-print-page > * { display: none !important; }
+  body.no-print-page::after {
+    content: "Printing is disabled on this page. Solutions are for on-screen viewing only - open the Sample Paper page to download or print the printable question paper.";
+    display: block;
+    padding: 60px 40px;
+    font-family: Inter, system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #111827;
+  }
+}
+
 /* ---------- board paper (PYQ question sheet) ---------- */
 .qp-sheet{background:#fff;border:1px solid #d8dde3;outline:1px solid #eef1f4;outline-offset:4px;border-radius:6px;padding:28px 26px 24px;box-shadow:0 1px 2px rgba(16,24,40,.05),0 12px 32px -16px rgba(16,24,40,.12)}
 @media (min-width:640px){.qp-sheet{padding:36px 40px 28px}}
