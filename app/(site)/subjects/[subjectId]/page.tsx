@@ -155,12 +155,25 @@ export default function SubjectPage({ params }: { params: { subjectId: string } 
  <h2 className="font-bold text-[17px] mt-1">English Sample Paper 2025-26</h2>
  <p className="text-[13px] text-ink-soft mt-1">The official sample paper, printable with one click, plus Advanced Print for double-sided printing. Solutions on a separate view-only page.</p>
  </div>
- <span className="flex items-center gap-1 text-[13px] font-bold text-brand-600 shrink-0">Open <Icon name="arrowUpRight" size={15} /></span>
- </Link>
- )}
- {sub.id === "sst" && (
- <Link
- href="/important-questions/sst"
+            <span className="flex items-center gap-1 text-[13px] font-bold text-brand-600 shrink-0">Open <Icon name="arrowUpRight" size={15} /></span>
+          </Link>
+        )}
+        {sub.id === "english" && (
+          <Link
+            href="/important-questions/english-sqp-2026-27"
+            className="mt-4 flex items-center justify-between gap-4 bg-white border border-slate-200 rounded-2xl p-5 hover:shadow-lift hover:-translate-y-0.5 transition"
+          >
+            <div>
+              <p className="font-mono text-[11px] font-semibold uppercase tracking-[.14em] text-ink-mute">CBSE 184 · 2026-27 · fully solved</p>
+              <h2 className="font-bold text-[17px] mt-1">English Sample Paper 2026-27 — fully solved</h2>
+              <p className="text-[13px] text-ink-soft mt-1">A different, newer sample paper - every question answered in the simplest words with Hinglish tips where available, detailed answers everywhere else, important lines underlined.</p>
+            </div>
+            <span className="flex items-center gap-1 text-[13px] font-bold text-brand-600 shrink-0">Open <Icon name="arrowUpRight" size={15} /></span>
+          </Link>
+        )}
+        {sub.id === "sst" && (
+          <Link
+            href="/important-questions/sst"
  className="mt-6 flex items-center justify-between gap-4 bg-white border border-slate-200 rounded-2xl p-5 hover:shadow-lift hover:-translate-y-0.5 transition"
  >
  <div>

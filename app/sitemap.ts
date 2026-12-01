@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/important-questions/ai-pyq-match`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE}/important-questions/english-sample-paper`, lastModified: now, changeFrequency: "monthly", priority: 0.85 },
     { url: `${SITE}/important-questions/english-solutions`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE}/important-questions/english-sqp-2026-27`, lastModified: now, changeFrequency: "monthly", priority: 0.85 },
     { url: `${SITE}/important-questions/ai`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
   ];
 
